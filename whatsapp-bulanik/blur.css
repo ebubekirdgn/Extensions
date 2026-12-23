@@ -1,0 +1,39 @@
+/* WhatsApp sayfa yapısını değiştirirse yalnızca bu seçicileri güncellemek yeterli. */
+html[data-wb-names] #pane-side [data-testid="cell-frame-title"],
+html[data-wb-names] #pane-side [role="gridcell"][aria-colindex="2"],
+html[data-wb-names] #pane-side span[dir="auto"][title],
+html[data-wb-names] #main header span[dir="auto"],
+html[data-wb-names] #main [data-testid="author"],
+html[data-wb-names] #main [data-id] span[dir="auto"]:not(.selectable-text) {
+  filter: blur(6px) !important;
+}
+
+html[data-wb-names][data-wb-hover] #pane-side [data-testid="cell-frame-title"]:hover,
+html[data-wb-names][data-wb-hover] #pane-side [role="gridcell"][aria-colindex="2"]:hover,
+html[data-wb-names][data-wb-hover] #pane-side span[dir="auto"][title]:hover,
+html[data-wb-names][data-wb-hover] #main header span[dir="auto"]:hover,
+html[data-wb-names][data-wb-hover] #main [data-testid="author"]:hover,
+html[data-wb-names][data-wb-hover] #main [data-id] span[dir="auto"]:not(.selectable-text):hover {
+  filter: none !important;
+}
+
+html[data-wb-messages] #pane-side [data-testid="cell-frame-secondary"],
+html[data-wb-messages] #pane-side [role="gridcell"][aria-colindex="2"] + div,
+html[data-wb-messages] #pane-side [data-testid="last-msg-status"],
+html[data-wb-messages] #main [data-testid="msg-container"],
+html[data-wb-messages] #main .message-in,
+html[data-wb-messages] #main .message-out,
+html[data-wb-messages] #main [data-id] .copyable-text {
+  filter: blur(7px) !important;
+}
+
+html[data-wb-messages][data-wb-hover] #pane-side [data-testid="cell-frame-secondary"]:hover,
+html[data-wb-messages][data-wb-hover] #pane-side [role="gridcell"][aria-colindex="2"] + div:hover,
+html[data-wb-messages][data-wb-hover] #pane-side [data-testid="last-msg-status"]:hover,
+html[data-wb-messages][data-wb-hover] #main [data-testid="msg-container"]:hover,
+html[data-wb-messages][data-wb-hover] #main .message-in:hover,
+html[data-wb-messages][data-wb-hover] #main .message-out:hover,
+html[data-wb-messages][data-wb-hover] #main [data-id] .copyable-text:hover {
+  filter: none !important;
+}
+

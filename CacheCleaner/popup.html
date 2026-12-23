@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>Cache Cleaner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Cache Cleaner</h2>
+    <p>Temizlemek istediğin verileri seç.</p>
+
+    <label>
+      <input type="checkbox" id="cache" checked>
+      Cache
+    </label>
+
+    <label>
+      <input type="checkbox" id="cookies">
+      Cookies
+    </label>
+
+    <label>
+      <input type="checkbox" id="history">
+      Browsing History
+    </label>
+
+    <label>
+      <input type="checkbox" id="localStorage">
+      Local Storage
+    </label>
+
+    <label>
+      <input type="checkbox" id="indexedDB">
+      IndexedDB
+    </label>
+
+    <button id="clearBtn">TEMİZLE</button>
+
+    <div id="status"></div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

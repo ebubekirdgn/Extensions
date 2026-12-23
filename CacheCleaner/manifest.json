@@ -1,0 +1,14 @@
+
+{
+  "manifest_version": 3,
+  "name": "My Cache Cleaner",
+  "version": "1.0.0",
+  "description": "Tek tıkla Chrome önbelleğini temizle.",
+  "permissions": [
+    "browsingData"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Cache Cleaner"
+  }
+}
